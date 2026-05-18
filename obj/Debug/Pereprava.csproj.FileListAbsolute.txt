@@ -1,0 +1,10 @@
+C:\Users\PC\source\repos\Pereprava\Pereprava\bin\Debug\Pereprava.exe.config
+C:\Users\PC\source\repos\Pereprava\Pereprava\bin\Debug\Pereprava.exe
+C:\Users\PC\source\repos\Pereprava\Pereprava\bin\Debug\Pereprava.pdb
+C:\Users\PC\source\repos\Pereprava\Pereprava\obj\Debug\Pereprava.csproj.AssemblyReference.cache
+C:\Users\PC\source\repos\Pereprava\Pereprava\obj\Debug\Pereprava.Form1.resources
+C:\Users\PC\source\repos\Pereprava\Pereprava\obj\Debug\Pereprava.Properties.Resources.resources
+C:\Users\PC\source\repos\Pereprava\Pereprava\obj\Debug\Pereprava.csproj.GenerateResource.cache
+C:\Users\PC\source\repos\Pereprava\Pereprava\obj\Debug\Pereprava.csproj.CoreCompileInputs.cache
+C:\Users\PC\source\repos\Pereprava\Pereprava\obj\Debug\Pereprava.exe
+C:\Users\PC\source\repos\Pereprava\Pereprava\obj\Debug\Pereprava.pdb
